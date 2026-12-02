@@ -10,11 +10,12 @@ client = Groq(api_key=key)
 prompt = "generate 5 interview questions for the role of "+ role
 if st.button("Generate response"):
   response = client.chat.completions.creates(
-  model = "openai-gpt-oss-120b",
-  messages = [{"role":"system","content":"you are a 10 years experienced technical interviewer"}.
+   
+   model = "openai-gpt-oss-120b",
+   messages = [{"role":"system","content":"you are a 10 years experienced technical interviewer"}.
                 {"role":"user","content":prompt}],
-              temperature = 0.7
-                )
+                temperature = 0.7)
+                
   output = response.choices[0].messages.content
   st.write(output)
                     
