@@ -16,6 +16,6 @@ if st.button("Generate response") :
                 {"role":"user","content":"prompt"}],
     temperature = 0.7)
                 
-  output = response.choices[0].messages.content
+   output = response.choices[0].messages.content
   st.write(output)
                     
