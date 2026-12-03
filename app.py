@@ -17,5 +17,5 @@ if st.button("Generate response") :
     temperature = 0.7)
                 
    output = response.choices[0].messages.content
-  st.write(output)
+   st.write(output)
                     
